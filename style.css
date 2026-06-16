@@ -1,0 +1,17 @@
+body{
+    background:black;
+    color:white;
+    text-align:center;
+    font-family:Arial;
+}
+
+video{
+    width:80%;
+    border:3px solid cyan;
+    border-radius:15px;
+}
+
+button{
+    padding:15px;
+    font-size:18px;
+}
